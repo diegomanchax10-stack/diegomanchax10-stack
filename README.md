@@ -14,7 +14,7 @@ Construyo soluciones con Python para automatizar procesos y analizar informació
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ### 🚀 Proyecto destacado
-**Seguimiento de clientes de ventas** — Herramienta en Python que lee una cartera de clientes, detecta quién lleva 7 o más días sin contacto según su etapa, genera borradores de seguimiento y resume todo en un tablero de Excel y una base SQLite.
+**[Seguimiento de clientes de ventas](https://github.com/diegomanchax10-stack/seguimiento-clientes)** — Herramienta en Python que lee una cartera de clientes, detecta quién lleva 7 o más días sin contacto según su etapa, genera borradores de seguimiento y resume todo en un tablero de Excel y una base SQLite.
 *(Datos de ejemplo, creados para demostración.)*
 
 ### 🌱 Actualmente
